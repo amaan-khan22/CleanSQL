@@ -213,7 +213,7 @@ The fine-tuned model handles data quality issues more reliably while being quick
 
 ## Author
 
-Built by Shatayu Thakur
+Built by Amaan Khan, Rohit Dhole & Shatayu Thakur. 
 
 ## License
 
